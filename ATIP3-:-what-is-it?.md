@@ -1,7 +1,7 @@
 # Historique  : 
 L'idée initiale est que l'on pense qu'il est possible de mettre en évidence, une molécule prometteuse vers de nouvelles thérapies du cancer du sein. Une protéine à été identifiée dans le laboratoire de Clara Nahmias à Gustave Roussy de Villejuif (Paris). Cette molécule, nommée ATIP3 ralentit la progression des tumeurs et des métastases du cancer du sein.
 
-# What does caractérise ATIP3 ?
+# What does caractrise ATIP3 ?
 Our timeline of ATIP3 start with the work of Molina and al.,2013. 
 
 A concept that can be important to define first is **metastatis**. It is a multistep process involving calcer cell migration and invasion acrross the extracellular matrix to reach the blood flow, followed by extravasation and colonization of secondary organs (1 in Molina et al., 2013). With millions of invasiv cancer cells reching the blood circulation, a few can establish at distant sites ans grow as metastases (2_5 in Molina et al., 2013). Metastasis, by being a fatal complication of breast cancer, is a leading cause of death by malignancy in women worldwide.
