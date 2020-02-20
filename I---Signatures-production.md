@@ -13,6 +13,8 @@ Another step that is important is the optimisation of the solutions. This optimi
 
 The first aspect is that for each method, we need the best tuning in the proper meaning of the term if the method has ways to be tuned. This, knowing that, this most adequate tuning has to be set for each problem. A problem is the union of the condittions underlying a test : mainly it is the inquiry and the data specificities,  (with a focus to be made on the classes of computationnal problems in it and the completeness of the datasets). The result is a ranking inside each class of the methods when a specific problem is considered.
 
+NB : One should also note that the results can easily vary even with minimal configuration changes. Also, synthetic benchmark results only serve to tell the overall performance of each GPU. The real-world suitability of the workstation notebook for a particular workflow needs to be evaluated before purchasing.
+
 The 2nd aspect is that even though a clear preference usually motivates to go from a class to another when choosing methods (the speed of the univariate tests or the ability of the supervised learning methods to select larger subsets of variables than were not easily put joined when using the univariates), a joint ranking of the methods across the classes studied can provided a more clearer choice. Hence, it is preferred, for a specific problem to rank the methods tuned accross classes of problems.
 
 
