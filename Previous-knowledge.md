@@ -93,13 +93,22 @@ At the molecular level, we show that ATIP3 is a microtubule- associated protein 
 ## Rodrigues-Ferreira et al., 2019 study : 
 
 ### Data
--Predictive biomarkers for tumor response to neoadjuvant chemotherapy are needed in breast cancer. This study investigates the predictive value of 280 genes encoding proteins that regulate microtubule assembly and function
-- By analyzing 3 independent multicenter randomized cohorts of breast cancer patients, we identified 17 genes that are differentially regulated in tumors achieving path- ological complete response (pCR) to neoadjuvant chemotherapy. We focused on the MTUS1 gene, whose major product, ATIP3, is a microtubule-associated protein down-regulated in aggressive breast tumors
+- 3 independent cohorts of breast cancer patients treated with taxane-based neoadjuvant chemotherapy
+
+
+- 
 
 ### Results 
+-Predictive biomarkers for tumor response to neoadjuvant chemotherapy are needed in breast cancer. This study investigates the predictive value of 280 genes encoding proteins that regulate microtubule assembly and function
+- By analyzing 3 independent multicenter randomized cohorts of breast cancer patients, we identified 17 genes that are differentially regulated in tumors achieving path- ological complete response (pCR) to neoadjuvant chemotherapy. We focused on the MTUS1 gene, whose major product, ATIP3, is a microtubule-associated protein down-regulated in aggressive breast tumors
 - low levels of ATIP3 are associ- ated with an increased pCR rate, pointing to ATIP3 as a predictive biomarker of breast tumor chemosensitivity
 - Using preclinical models of patient-derived xenografts and 3-dimensional models of breast cancer cell lines, we show that low ATIP3 levels sensitize tumors to the effects of taxanes but not DNA-damaging agents. ATIP3 silencing improves the proapoptotic effects of paclitaxel and induces mitotic abnormalities, including centrosome amplification and multipolar spindle formation, which results in chromosome mis- segregation leading to aneuploidy. As shown by time-lapse video microscopy, ATIP3 depletion exacerbates cytokinesis failure and mi- totic death induced by low doses of paclitaxel
 -Our results favor a mechanism by which the combination of ATIP3 deficiency and pacli- taxel treatment induces excessive aneuploidy, which in turn results in elevated cell death. Together, these studies highlight ATIP3 as an important regulator of mitotic integrity and a useful predictive bio- marker for a population of chemoresistant breast cancer patients
 ### Lessons 
+-Low levels of ATIP3 were significantly more frequent in breast tumors that achieved pCR compared with those that did not respond to treatment, suggesting that low ATIP3 expression may be used as a marker to identify breast cancers that are highly sensitive to taxane-containing chemo- therapy.
+- in all 3 cohorts analyzed, 98 to 100% of tumors expressing high levels of ATIP3 failed to achieve pCR, indicating that ATIP3 may also be a useful biomarker to select patients unlikely to respond to conventional chemotherapy, which is of clinical importance to limit toxicity and side effects of ineffective treatments.
+- Low ATIP3 levels predict the response to neoadjuvant chemotherapy even better than ER-negative status and can further identify responders among ER-negative tumors. This finding is of particular interest for triple-negative breast tumors for which chemotherapy remains the unique therapeutic option (30).
+- it would be interesting to broaden our study to other types of malignancies, such as prostate, lung, and ovarian cancer, where taxanes are frequently used
+- low levels of ATIP3 are associated with high sensitivity to docetaxel, with no impact on the response to DNA-targeting agents. Accordingly, ATIP3 silencing sensitizes cancer cells to low doses of paclitaxel and potentiates the well-known effects of the drug on mitotic arrest and apoptosis. result given that ATIP3 silencing increases MT dynamics (25), which is opposite to the MT-stabilizing effects of taxanes.
 
 
