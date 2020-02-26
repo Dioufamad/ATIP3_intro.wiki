@@ -94,9 +94,9 @@ At the molecular level, we show that ATIP3 is a microtubule- associated protein 
 
 ### Data
 - 3 independent cohorts of breast cancer patients treated with taxane-based neoadjuvant chemotherapy
-
-
+- a panel of 280 genes encoding MT-regulating proteins to evaluate their predictive value as bio- markers of neoadjuvant taxane-based chemotherapy in breast can- cer patients
 - 
+
 
 ### Results 
 -Predictive biomarkers for tumor response to neoadjuvant chemotherapy are needed in breast cancer. This study investigates the predictive value of 280 genes encoding proteins that regulate microtubule assembly and function
