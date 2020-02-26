@@ -127,6 +127,28 @@ to spindle multipolarity and subsequent chromosome missegregation and aneuploidy
 
 3. **ATIP3 as a biomarker for chemosensitivity :** in conclusion, while the consequences of centrosome ampli-fication and CIN for therapeutic responses in cancer patients still remain a matter of debate (38), our data emphasize the link between centrosome amplification and increased pCR rates for breast tumors. Our results highlight ATIP3 as a predictive bio- marker to select a population of breast cancer patients who are likely to benefit from taxane-based chemotherapy and open the way to therapeutic strategies based on increasing centrosomal alterations to achieve chemosensitivity
 
+# Focus on the 3 cohorts data from Rodrigues-Ferreira et al., 2019
+
+- To identify predictive biomarkers of sensitivity to neoadjuvant chemotherapy in breast cancer, we analyzed a panel of 280 genes encoding MT regulatory proteins, including MAPs and mitotic kinases
+- We compared gene expression profiles with clinical data in 3 independent cohorts (R02, MDA, and R04) of 115, 133, and 142 breast cancer patients, re- spectively (SI Appendix,Table S1).
+- We identified a total of 118 genes that were significantly differentially regulated (P < 0.01) in patients whoachievedpCR compared to those(NpR) whodid not
+- Among them, 17 were common to all 3 cohorts (Fig. 1 A and B,Table 1,and SI Appendix,Table S2)
+- These genes encode structural MAPs that regulate MT stability (MAPT,MTUS1,STMN1), MT end-binding proteins (ASPM, GTSE1, RACGAP1), protein kinases and their regulators (AURKB, MAST4, TPX2), and molecular motors (a total of 8 kinesins) that control mitosis, cytokinesis, or intracellular transport. O
+- Of note, the MT-stabilizing protein tau encoded by MAPT was previously described as a potent predictor of taxane- based chemotherapy in breast cancer (16–21), therefore validating our gene profiling approach
+- Besides MAPT,the MTUS1 gene consistently reached higher
+fold change and better P value in all 3 cohorts (Fig. 1B). We thus focused our attention on MTUS1, whose gene product ATIP3 has been identified as a prognostic biomarker of patient survival with potent tumor suppressor effects in breast cancer (24, 25)
+- In each cohort of breast cancer patients examined, MTUS1 Affymetrix probe set intensities were significantly lower in cases with pCR than in those with NpR (Fig. 1C and SI Appendix, Figs. S1–S3)
+- Receiver operating curves (ROCs) revealed area under the curve (AUC) values of 0.717 (P = 0.007), 0.699 (P = 0.0005), and 0.769 (P < 0.0001) in the R02, MDA and R04 cohorts, respectively, indicating that MTUS1 levels predict the response to chemother- apy with good accuracy (Fig. 1D and SI Appendix,Figs.S1–S3)
+- Tumors were then classified into 3 groups expressing high,
+medium, and low MTUS1 levels according to heat map hierarchical clustering (Fig. 1 E and F)
+- In the R02 cohort, the pCR rate was 32% (8/25) in tumors expressing low MTUS1 levels compared to 11.9% (7/59) and 0% (0/31) in those expressing medium and high levels of MTUS1,respectively(Fig. 1G), indicating that the sub- population of low-MTUS1-expressing tumors is more likely to achieve complete response
+- Of note, 100% of tumors with high MTUS1 levels failed to achieve pCR, suggesting that high MTUS1 levels may identify patients unlikely to respond to chemothera- peutic treatment (Fig. 1G).
+- Similar results were obtained using the 2 other cohorts of patients (SI Appendix,Figs.S2D and S3D)
+- Univariate logistic regression analysis including age, hormone receptors, HER2, tumor grade, stage, nodal status, and MTUS1 level identified hormonal receptors ER (odds ratio [OR]: 4.46; CI: 1.4 to 14.2) and PR (OR: 6.5; CI: 1.39 to 30.36), as well as MTUS1 (OR: 5.37; CI: 1.71 to 16.84), as predictive factors associated with pCR after neoadjuvant chemotherapy (Table 2 and SI Appendix, Table S3).
+- In multivariate analysis, ER (OR: 4.66; CI: 1.46 to 14.81) and MTUS1 (OR: 12.16; CI: 3.88 to 38.07) were identified as independent predictors of pCR (Table 2 and SI Appendix,Table S3). These
+- These results indicate that low MTUS1 status may be used to identify patients with high response rates : Notably, 32% of low- MTUS1 tumors were associated with pCR, compared to 25% for ER-negative tumors. Combining ER status and low MTUS1 levels further increased the pCR rate from 7 to 25% among ER- positive tumors and 25 to 39% among ER-negative tumors of the R02 cohort (Fig. 1H).Similar results were obtained with the 2 other series of patients (SI Appendix, Figs. S2E and S3E). 
+- Real- time RT-PCR analysis performed in a panel of 106 breast tumors of the R02 cohort using 3 different pairs of oligonucleotides showed significant correlation between ATIP3 messenger RNA (mRNA) levels and MTUS1 Affymetrix probe set intensities (Fig. 1I and SI Appendix, Fig. S1 D–F). Together, these results indicate that low ATIP3 mRNA levels predict breast tumor response to chemotherapy
+
 
 
 
