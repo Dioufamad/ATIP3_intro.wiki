@@ -15,8 +15,9 @@ This objective imply reflecting on two points :
 (A) This part is the whole focus of Clara Nahmias team on ATIP3. Supported by the computational advice of Chloé-Agathe Azencott, it consists of : 
 - the management of the data to analyse. Gene-expression profiles is the first focus but it is not put aside the implication of others genomic layers.
 - the selection of the algorithms to use on the data for selection of variables most likely regulating ATIP3 levels and action/effects
+- the interpretation of the variables selection
 - the curation of an interplay between the elements in the selection made. 
-- the 
+- the bridging between the interplay and candidates for treatment streategies
 
 here is a small to-do list for this part : 
 0 : make a code for each class of methods as ready to run code
@@ -29,10 +30,10 @@ here is a small to-do list for this part :
 
 4 : at this point, generating list of features is a hot launch, we need to focus on the treatments side and also mak it a hot launches
 
-(B)
+(B) This is the chemo-informatics part of the project. It is destined to find suitable candidate treatment strategies for the triple negative breast cancer tumours. This part will benefit from the direction and counseling of Veronique Stoven (CBIO of Mines Paris tech,Curie Institute, INSERM U900). It will consist of : 
+- the exploration of chemoinformatics and it's virtual screenning basics
+- next steps that are still in construction
 
 here is a small to-do list for this part :
 
-
-
-5 : what we know about each of the two wings of the projects has to be crossed...to be thought about.
+5 : what we know about each of the two wings of the projects has to be crossed...to be thought about. This is for concordance over the whole landscape of the ATIP3 protein in the event of the beast cancer tumour.
