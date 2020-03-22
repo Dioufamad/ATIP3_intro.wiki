@@ -29,3 +29,7 @@ En revenant au dogme biologique sur l'origine d'une protéine, il existe une sé
 - I :  Comment pouvons nous identifier les pièces impliquées dans l'environnement ATIP3? 
 - II : En partant de l'hypothèse que nous pouvons toujours manquer de capturer certaines pièces, tout lot de ces pièces capturées (une signature) est alors un sous-jeu de la totalité. Quelles est la stabilité attribuée alors, pour chaque type de cas étudié (un cas étant un type de cancer dans des condittions données), à l'implication de chaque pièce ? 
 - III : En posant l'hypothèse d'un jeu qui existerait entre ces pièces et variant selon les cas de cancer pour aboutir à la survenue observée, comment pouvons nous alors identifier ce jeu (toujours selon le type de cancer)?
+
+# Targeted population by this project 
+from the Gianchini et al., 2016 , we take the following : 
+In spite of this complexity, clinical decisions still rely primarily on the assessment of three markers: the expression of the endocrine receptors for oestrogen and progesterone (ER and PgR, respectively) and the aberrant expression of HER2. The definition of triple-negative breast cancer (TNBC) applies to all tumours that lack the expression of ER, PgR and HER2, all of which are molecular targets of therapeutic agents. Nevertheless, chemotherapy is still the primary established treatment option for patients with early-stage and those with advanced-stage TNBC.
