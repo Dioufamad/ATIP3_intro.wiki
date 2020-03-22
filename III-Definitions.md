@@ -2,7 +2,15 @@ A great deal of knowledge has been accumulated in the field of oncology. This pa
 - Based on (Rodrigues-Ferreira et al., 2019).
 
 1. **Neoadjuvant chemotherapy**, administered before surgery, represents an option for a number of breast cancer patients (1). Also called Preoperative chemotherapy, it decreases primary tu- mor burden, thus facilitating breast conservation (2, 3), and administration of chemotherapy on naïve tumors prior to surgery also provides the opportunity to rapidly measure tumor response and identify breast cancer patients who may gain an advantage from the treatment.
-2. The achievement of **pathological complete response (pCR)**, characterized by complete eradication of all invasive cancer cells from the breast and axillary lymph nodes, is often considered a surrogate end point for cancer-free survival after neoadjuvant setting, especially in aggressive triple-negative breast tumors (4, 5).
+2. **Targeted population by this project :**
+from the work of Gianchini et al., 2016 , we take the following as the largest population to consider: 
+In spite of this complexity, clinical decisions still rely primarily on the assessment of three markers: the expression of the endocrine receptors for oestrogen and progesterone (ER and PgR, respectively) and the aberrant expression of HER2. The definition of triple-negative breast cancer (TNBC) applies to all tumours that lack the expression of ER, PgR and HER2, all of which are molecular targets of therapeutic agents. Nevertheless, chemotherapy is still the primary established treatment option for patients with early-stage and those with advanced-stage TNBC.
+
+**This population can be restricted by taking this into account** from th internal work: 
+The achievement of **pathological complete response (pCR)**, characterized by complete eradication of all invasive cancer cells from the breast and axillary lymph nodes, is often considered a surrogate end point for cancer-free survival after neoadjuvant setting, especially in aggressive triple-negative breast tumors (4, 5).
+
+**A focus on ATIP3 only can be made by taking into account the expression levels of ATIP3** in comparison to other genes expression 
+
 3. Clinical parameters, such as estrogen receptor-negative status, high histological grade, and high pro- liferative status, have been associated with greater sensitivity to chemotherapy (5, 6). However, the proportion of **patients who achieve a pCR following preoperative chemotherapy remains low**, reaching 15 to 20% in the whole population and 30 to 40% in ER-negative tumors (7, 8).
 4.Considering the rapidly growing area of personalized medicine, the **identification of efficient molecular markers that can predict sensitivity to chemotherapy is crucial to select patients who may benefit from therapy**, thereby avoiding unnecessary treatment and associated toxicities for those who remain resistant (9).
 5. The **most used regimens in the neoadjuvant setting of breast cancer patients** include taxanes and anthracyclines, whose combi- nation is associated with improved outcome compared to anthra- cyclines alone (3). 
